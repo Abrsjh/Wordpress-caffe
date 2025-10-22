@@ -1,0 +1,538 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<MainLayout title="Book Appointment - Elite Barbershop">
+  <Navigation />
+  
+  <section class="booking-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title decorative-heading">Reserve Your Experience</h1>
+      <p class="hero-subtitle">Premium Grooming Awaits</p>
+    </div>
+  </section>
+
+  <section class="booking-section">
+    <div class="container">
+      <div class="booking-layout">
+        <div class="booking-info">
+          <h2 class="info-title decorative-heading">Book Your Appointment</h2>
+          <div class="divider"></div>
+          <p class="info-text">
+            Experience the Elite difference. Select your preferred barber, service, and time slot below. 
+            We look forward to providing you with an exceptional grooming experience.
+          </p>
+
+          <div class="booking-features">
+            <div class="feature-item">
+              <div class="feature-icon">📅</div>
+              <div class="feature-content">
+                <h4>Flexible Scheduling</h4>
+                <p>Book appointments 7 days a week</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">⏰</div>
+              <div class="feature-content">
+                <h4>Extended Hours</h4>
+                <p>Early morning to late evening slots</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">👤</div>
+              <div class="feature-content">
+                <h4>Choose Your Barber</h4>
+                <p>Select from our team of masters</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">💳</div>
+              <div class="feature-content">
+                <h4>Easy Payment</h4>
+                <p>Pay in-person or online</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info">
+            <h3 class="contact-title">Need Assistance?</h3>
+            <div class="contact-details">
+              <p>📞 <strong>(555) 123-4567</strong></p>
+              <p>✉️ <strong>bookings@elitebarbershop.com</strong></p>
+              <p>📍 <strong>123 Main Street, Downtown</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-container">
+          <form class="booking-form" id="bookingForm">
+            <h3 class="form-title">Schedule Your Visit</h3>
+
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required placeholder="John Doe">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Select Service *</label>
+              <select id="service" name="service" required>
+                <option value="">Choose a service...</option>
+                <option value="signature">Signature Cut - $65</option>
+                <option value="executive">Executive Cut & Style - $85</option>
+                <option value="shave">Hot Towel Shave - $55</option>
+                <option value="beard">Beard Grooming - $45</option>
+                <option value="royal">Royal Treatment Package - $125</option>
+                <option value="coloring">Hair Coloring - $75</option>
+                <option value="scalp">Scalp Treatment - $40</option>
+                <option value="kids">Young Gentleman's Cut - $35</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="barber">Preferred Barber</label>
+              <select id="barber" name="barber">
+                <option value="">No preference</option>
+                <option value="marcus">Marcus Sterling</option>
+                <option value="alessandro">Alessandro Rossi</option>
+                <option value="jamal">Jamal Washington</option>
+                <option value="viktor">Viktor Novak</option>
+                <option value="carlos">Carlos Mendez</option>
+                <option value="david">David Chen</option>
+                <option value="ethan">Ethan Blake</option>
+                <option value="rafael">Rafael Santos</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Preferred Date *</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="time">Preferred Time *</label>
+                <select id="time" name="time" required>
+                  <option value="">Select time...</option>
+                  <option value="09:00">9:00 AM</option>
+                  <option value="10:00">10:00 AM</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="14:00">2:00 PM</option>
+                  <option value="15:00">3:00 PM</option>
+                  <option value="16:00">4:00 PM</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Additional Notes</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Any special requests or preferences..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Confirm Booking</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking-hours">
+    <div class="container">
+      <div class="hours-content">
+        <div class="hours-info">
+          <h2 class="hours-title decorative-heading">Operating Hours</h2>
+          <div class="divider"></div>
+          <div class="hours-list">
+            <div class="hours-item">
+              <span class="day">Monday - Friday</span>
+              <span class="time">9:00 AM - 8:00 PM</span>
+            </div>
+            <div class="hours-item">
+              <span class="day">Saturday</span>
+              <span class="time">9:00 AM - 8:00 PM</span>
+            </div>
+            <div class="hours-item">
+              <span class="day">Sunday</span>
+              <span class="time">10:00 AM - 6:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="policy-info">
+          <h3 class="policy-title">Booking Policy</h3>
+          <ul class="policy-list">
+            <li>⏰ Please arrive 5 minutes before your appointment</li>
+            <li>📱 Receive SMS reminders 24 hours before</li>
+            <li>🔄 Free cancellation up to 4 hours before</li>
+            <li>💳 Late cancellations may incur a fee</li>
+            <li>✨ First-time clients receive 10% off</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</MainLayout>
+
+<style>
+  .booking-hero {
+    height: 50vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: 
+      linear-gradient(135deg, rgba(26, 26, 26, 0.85), rgba(44, 44, 44, 0.7)),
+      url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=2000&auto=format&fit=crop') center/cover;
+    margin-top: 80px;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 0%, rgba(26, 26, 26, 0.6) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--gold);
+    margin-bottom: 1rem;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.5);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 3px;
+    color: var(--cream);
+  }
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+  }
+
+  .booking-section {
+    background: linear-gradient(180deg, var(--dark-bg) 0%, var(--charcoal) 100%);
+  }
+
+  .booking-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .divider {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--dark-gold));
+    margin: 1.5rem 0;
+  }
+
+  .info-title {
+    font-size: 3rem;
+    color: var(--gold);
+  }
+
+  .info-text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--cream);
+    opacity: 0.9;
+    margin-bottom: 3rem;
+  }
+
+  .booking-features {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .feature-item {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(212, 175, 55, 0.1);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+  }
+
+  .feature-content h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 0.3rem;
+    letter-spacing: 1px;
+  }
+
+  .feature-content p {
+    color: var(--cream);
+    opacity: 0.8;
+  }
+
+  .contact-info {
+    background: rgba(212, 175, 55, 0.05);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+  }
+
+  .contact-title {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    letter-spacing: 2px;
+  }
+
+  .contact-details p {
+    font-size: 1.1rem;
+    color: var(--cream);
+    margin-bottom: 1rem;
+  }
+
+  .booking-form-container {
+    background: var(--charcoal);
+    padding: 3rem;
+    border-radius: 20px;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  }
+
+  .form-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 2rem;
+    text-align: center;
+    letter-spacing: 2px;
+  }
+
+  .form-group {
+    margin-bottom: 2rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  label {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+    letter-spacing: 1px;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(26, 26, 26, 0.5);
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    border-radius: 10px;
+    color: var(--cream);
+    font-size: 1rem;
+    font-family: 'Cormorant Garamond', serif;
+    transition: all 0.3s ease;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+  }
+
+  select {
+    cursor: pointer;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  .submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+    color: var(--charcoal);
+    padding: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+  }
+
+  .submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.6);
+  }
+
+  .booking-hours {
+    background: var(--dark-bg);
+  }
+
+  .hours-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+
+  .hours-title {
+    font-size: 2.5rem;
+    color: var(--gold);
+  }
+
+  .hours-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .hours-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem;
+    background: var(--charcoal);
+    border-radius: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+  }
+
+  .day {
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+
+  .time {
+    font-size: 1.1rem;
+    color: var(--cream);
+  }
+
+  .policy-info {
+    background: var(--charcoal);
+    padding: 2.5rem;
+    border-radius: 20px;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+  }
+
+  .policy-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+  }
+
+  .policy-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .policy-list li {
+    font-size: 1.1rem;
+    color: var(--cream);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 1024px) {
+    .booking-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .hours-content {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      padding: 3rem 1.5rem;
+    }
+
+    .booking-form-container {
+      padding: 2rem 1.5rem;
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('bookingForm') as HTMLFormElement;
+    const dateInput = document.getElementById('date') as HTMLInputElement;
+
+    const today = new Date();
+    today.setDate(today.getDate() + 1);
+    dateInput.min = today.toISOString().split('T')[0];
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData.entries());
+      
+      alert(`Thank you for booking with Elite Barbershop!\n\nYour appointment details:\nName: ${data.name}\nService: ${data.service}\nDate: ${data.date}\nTime: ${data.time}\n\nWe'll send you a confirmation email shortly.`);
+      
+      form.reset();
+    });
+  });
+</script>

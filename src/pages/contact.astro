@@ -1,0 +1,616 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<MainLayout title="Contact Us - Elite Barbershop">
+  <Navigation />
+  
+  <section class="contact-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title decorative-heading">Get In Touch</h1>
+      <p class="hero-subtitle">We're Here to Serve You</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info-section">
+          <h2 class="section-title decorative-heading">Visit Us</h2>
+          <div class="divider"></div>
+          
+          <div class="info-blocks">
+            <div class="info-block">
+              <div class="info-icon">📍</div>
+              <div class="info-content">
+                <h3>Location</h3>
+                <p>123 Main Street<br/>Downtown District<br/>City, State 12345</p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon">📞</div>
+              <div class="info-content">
+                <h3>Phone</h3>
+                <p><a href="tel:5551234567">(555) 123-4567</a></p>
+                <p class="small">Call or text anytime</p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon">✉️</div>
+              <div class="info-content">
+                <h3>Email</h3>
+                <p><a href="mailto:info@elitebarbershop.com">info@elitebarbershop.com</a></p>
+                <p class="small">We respond within 24 hours</p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon">🕐</div>
+              <div class="info-content">
+                <h3>Hours</h3>
+                <p>Mon-Sat: 9AM - 8PM<br/>Sunday: 10AM - 6PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-section">
+            <h3 class="social-title">Follow Our Journey</h3>
+            <div class="social-links">
+              <a href="#" class="social-btn instagram">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
+                </svg>
+                Instagram
+              </a>
+              <a href="#" class="social-btn facebook">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+                Facebook
+              </a>
+              <a href="#" class="social-btn twitter">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                </svg>
+                Twitter
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container">
+          <form class="contact-form" id="contactForm">
+            <h3 class="form-title">Send Us a Message</h3>
+            <p class="form-subtitle">Have a question? We'd love to hear from you.</p>
+
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" required placeholder="John Doe">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choose a topic...</option>
+                <option value="appointment">Appointment Inquiry</option>
+                <option value="services">Services Question</option>
+                <option value="membership">Membership Info</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="map-container">
+      <div class="map-placeholder">
+        <div class="map-content">
+          <h3>📍 Find Us Here</h3>
+          <p>123 Main Street, Downtown District</p>
+          <p>Free parking available in the rear</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">FREQUENTLY ASKED</span>
+        <h2 class="section-title decorative-heading">Common Questions</h2>
+        <div class="divider center"></div>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h4 class="faq-question">Do I need an appointment?</h4>
+          <p class="faq-answer">While walk-ins are welcome, we highly recommend booking an appointment to ensure your preferred time and barber are available.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">What payment methods do you accept?</h4>
+          <p class="faq-answer">We accept cash, all major credit cards, Apple Pay, Google Pay, and contactless payments.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">What's your cancellation policy?</h4>
+          <p class="faq-answer">You can cancel or reschedule up to 4 hours before your appointment at no charge. Late cancellations may incur a $25 fee.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">Do you offer gift cards?</h4>
+          <p class="faq-answer">Yes! Gift cards are available in any denomination and make the perfect gift. Purchase in-store or contact us to arrange.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">Is parking available?</h4>
+          <p class="faq-answer">Yes, we have free parking in the rear of our building. Street parking is also available on Main Street.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">Do you serve children?</h4>
+          <p class="faq-answer">Absolutely! Our Young Gentleman's Cut is perfect for boys 12 and under. We provide a patient, welcoming experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</MainLayout>
+
+<style>
+  .contact-hero {
+    height: 50vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: 
+      linear-gradient(135deg, rgba(26, 26, 26, 0.85), rgba(44, 44, 44, 0.7)),
+      url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2000&auto=format&fit=crop') center/cover;
+    margin-top: 80px;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 0%, rgba(26, 26, 26, 0.6) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--gold);
+    margin-bottom: 1rem;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.5);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 3px;
+    color: var(--cream);
+  }
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+  }
+
+  .section-label {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 4px;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--cream);
+    margin-bottom: 1.5rem;
+  }
+
+  .divider {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--dark-gold));
+    margin-bottom: 2rem;
+  }
+
+  .divider.center {
+    margin: 2rem auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .contact-section {
+    background: linear-gradient(180deg, var(--dark-bg) 0%, var(--charcoal) 100%);
+  }
+
+  .contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .section-title.decorative-heading {
+    font-size: 3rem;
+    color: var(--gold);
+  }
+
+  .info-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    margin: 3rem 0;
+  }
+
+  .info-block {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+  }
+
+  .info-icon {
+    font-size: 3rem;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(212, 175, 55, 0.1);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .info-content h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+    letter-spacing: 2px;
+  }
+
+  .info-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--cream);
+  }
+
+  .info-content p.small {
+    font-size: 0.95rem;
+    opacity: 0.7;
+    margin-top: 0.3rem;
+  }
+
+  .info-content a {
+    color: var(--gold);
+    transition: all 0.3s ease;
+  }
+
+  .info-content a:hover {
+    text-decoration: underline;
+  }
+
+  .social-section {
+    background: rgba(212, 175, 55, 0.05);
+    padding: 2.5rem;
+    border-radius: 15px;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    margin-top: 3rem;
+  }
+
+  .social-title {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 2rem;
+    text-align: center;
+    letter-spacing: 2px;
+  }
+
+  .social-links {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .social-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 2rem;
+    background: var(--charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 50px;
+    color: var(--cream);
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .social-btn:hover {
+    border-color: var(--gold);
+    background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+    color: var(--charcoal);
+    transform: translateY(-2px);
+  }
+
+  .contact-form-container {
+    background: var(--charcoal);
+    padding: 3rem;
+    border-radius: 20px;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  }
+
+  .form-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+    text-align: center;
+    letter-spacing: 2px;
+  }
+
+  .form-subtitle {
+    text-align: center;
+    color: var(--cream);
+    opacity: 0.8;
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+  }
+
+  .form-group {
+    margin-bottom: 2rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  label {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+    letter-spacing: 1px;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(26, 26, 26, 0.5);
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    border-radius: 10px;
+    color: var(--cream);
+    font-size: 1rem;
+    font-family: 'Cormorant Garamond', serif;
+    transition: all 0.3s ease;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  .submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+    color: var(--charcoal);
+    padding: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+  }
+
+  .submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.6);
+  }
+
+  .map-section {
+    background: var(--dark-bg);
+  }
+
+  .map-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem 5rem;
+  }
+
+  .map-placeholder {
+    height: 500px;
+    background: 
+      linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(26, 26, 26, 0.9)),
+      url('https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=2000&auto=format&fit=crop') center/cover;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+  }
+
+  .map-content {
+    text-align: center;
+    background: rgba(26, 26, 26, 0.9);
+    padding: 3rem;
+    border-radius: 15px;
+    border: 2px solid var(--gold);
+  }
+
+  .map-content h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+  }
+
+  .map-content p {
+    font-size: 1.2rem;
+    color: var(--cream);
+    margin-bottom: 0.5rem;
+  }
+
+  .map-btn {
+    display: inline-block;
+    margin-top: 2rem;
+    background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+    color: var(--charcoal);
+    padding: 1rem 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+  }
+
+  .map-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(212, 175, 55, 0.5);
+  }
+
+  .faq-section {
+    background: var(--charcoal);
+  }
+
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+  }
+
+  .faq-item {
+    background: var(--dark-bg);
+    padding: 2.5rem;
+    border-radius: 15px;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .faq-item:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);
+  }
+
+  .faq-question {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+  }
+
+  .faq-answer {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--cream);
+    opacity: 0.9;
+  }
+
+  @media (max-width: 1024px) {
+    .contact-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      padding: 3rem 1.5rem;
+    }
+
+    .contact-form-container {
+      padding: 2rem 1.5rem;
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .social-links {
+      flex-direction: column;
+    }
+
+    .faq-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('contactForm') as HTMLFormElement;
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData.entries());
+      
+      alert(`Thank you for reaching out, ${data.name}!\n\nWe've received your message and will respond within 24 hours.\n\nSubject: ${data.subject}`);
+      
+      form.reset();
+    });
+  });
+</script>
