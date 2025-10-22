@@ -1,0 +1,176 @@
+---
+---
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="/" class="logo">
+      <span class="logo-elite">ELITE</span>
+      <span class="logo-separator">·</span>
+      <span class="logo-barber">BARBERSHOP</span>
+    </a>
+    
+    <div class="nav-links">
+      <a href="/" class="nav-link">Home</a>
+      <a href="/services" class="nav-link">Services</a>
+      <a href="/gallery" class="nav-link">Gallery</a>
+      <a href="/team" class="nav-link">Our Team</a>
+      <a href="/booking" class="nav-link">Book Now</a>
+      <a href="/contact" class="nav-link">Contact</a>
+    </div>
+
+    <button class="book-btn">Reserve Your Spot</button>
+    
+    <div class="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(26, 26, 26, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 1px solid var(--gold);
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.1);
+  }
+
+  .nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    letter-spacing: 3px;
+  }
+
+  .logo-elite {
+    color: var(--gold);
+    text-shadow: 2px 2px 4px rgba(212, 175, 55, 0.3);
+  }
+
+  .logo-separator {
+    color: var(--cream);
+    font-size: 2rem;
+  }
+
+  .logo-barber {
+    color: var(--cream);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .nav-link {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--cream);
+    position: relative;
+    letter-spacing: 1px;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+
+  .nav-link:hover {
+    color: var(--gold);
+  }
+
+  .book-btn {
+    background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+    color: var(--charcoal);
+    padding: 0.8rem 2rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+  }
+
+  .book-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(212, 175, 55, 0.5);
+    background: linear-gradient(135deg, var(--dark-gold), var(--gold));
+  }
+
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .mobile-menu span {
+    width: 30px;
+    height: 3px;
+    background: var(--gold);
+    transition: all 0.3s ease;
+  }
+
+  @media (max-width: 1024px) {
+    .nav-links {
+      display: none;
+    }
+
+    .mobile-menu {
+      display: flex;
+    }
+
+    .book-btn {
+      display: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .nav-container {
+      padding: 1rem 1.5rem;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<script>
+  const mobileMenu = document.querySelector('.mobile-menu');
+  const navLinks = document.querySelector('.nav-links');
+  
+  if (mobileMenu && navLinks) {
+    mobileMenu.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  }
+</script>
